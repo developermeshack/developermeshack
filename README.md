@@ -1,16 +1,19 @@
-## Hi there 👋
+# Ayub Meshack Owuor
 
-<!--
-**developermeshack/developermeshack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full stack developer in Kenya. I work on web apps and Shopify stores: the pages people see, the data and integrations behind them, and the fixes that keep it all running.
 
-Here are some ideas to get you started:
+**Skills**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Front end: HTML, CSS, JavaScript, responsive layouts
+- Back end and data: Python, SQL, MySQL, API integrations
+- Shopify: Liquid, theme customisation, app setup, store upkeep
+
+**Projects**
+
+- Open Clean AI (formerly CleanIt AI): a browser-based data-cleaning tool concept. I contributed frontend work.
+- Supermarket Navigation System: helps shoppers find products and where they are in the store.
+- University LMS improvement: work on Kibabii University's learning platform, plus a virtual assistant concept.
+
+**Experience:** Shopify Developer at Mommente since 2025. BSc in Information Technology, Kibabii University.
+
+**Contact:** ayubmeshack842@gmail.com, East Africa Time (UTC+3)
